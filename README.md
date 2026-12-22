@@ -1,5 +1,7 @@
 # VoxEra
 
+**Loyiha egasi** [@murod7585](https://github.com/murod7585)
+
 Inglizcha subtitrli YouTube videosini o‘zbekcha ovoz bilan bo‘laklab ijro etadigan mahalliy tadqiqot dasturi. Bir videoda bir nechta suhbatdoshga alohida ovoz profillari tayinlanadi.
 
 ## Windows’da boshlash
