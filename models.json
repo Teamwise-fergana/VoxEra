@@ -1,0 +1,92 @@
+{
+  "roles.onnx": {
+    "url": "https://huggingface.co/pirisman-weber/wav2vec2-large-robust-6-ft-age-gender-onnx/resolve/481890eff12aeb829f7961f82505763c6a2064bf/onnx/model_quantized.onnx",
+    "sha256": "c6399ab4e8def92fa8bc5ab843c7398f873dc7668f3ef3cc5b2ecd426612100f",
+    "size": 91376973
+  },
+  "speaker.onnx": {
+    "url": "https://github.com/k2-fsa/sherpa-onnx/releases/download/speaker-recongition-models/3dspeaker_speech_campplus_sv_en_voxceleb_16k.onnx",
+    "sha256": "98daf9bcf1c8abf3db374fec4c27a5eda7c58705bb3f180d057b085a72a88bb5",
+    "size": 29596979
+  },
+  "face_detection_yunet_2023mar.onnx": {
+    "url": "https://media.githubusercontent.com/media/opencv/opencv_zoo/main/models/face_detection_yunet/face_detection_yunet_2023mar.onnx",
+    "sha256": "8f2383e4dd3cfbb4553ea8718107fc0423210dc964f9f4280604804ed2552fa4",
+    "size": 232589
+  },
+  "face_recognition_sface_2021dec_int8.onnx": {
+    "url": "https://media.githubusercontent.com/media/opencv/opencv_zoo/main/models/face_recognition_sface/face_recognition_sface_2021dec_int8.onnx",
+    "sha256": "2b0e941e6f16cc048c20aee0c8e31f569118f65d702914540f7bfdc14048d78a",
+    "size": 9896933
+  },
+  "model/bundle.json": {
+    "url": "https://huggingface.co/islomov/gapi-uz-gapiring-v2/resolve/6d66dbee4024c3a04b0ef7c74f035ff06251d758/edge/bundle.json",
+    "sha256": "f11272898d253ddb89bb89504c4a6460e2671ee0cd3b9ef5645fe2c455f2464f",
+    "size": 10703
+  },
+  "model/flow_lm_flow_int8.onnx": {
+    "url": "https://huggingface.co/islomov/gapi-uz-gapiring-v2/resolve/6d66dbee4024c3a04b0ef7c74f035ff06251d758/edge/flow_lm_flow_int8.onnx",
+    "sha256": "7baffd61cf0e6e75995756526749e09c1a751aa6b254ca031c5c677408cc4703",
+    "size": 10048804
+  },
+  "model/flow_lm_main_int8.onnx": {
+    "url": "https://huggingface.co/islomov/gapi-uz-gapiring-v2/resolve/6d66dbee4024c3a04b0ef7c74f035ff06251d758/edge/flow_lm_main_int8.onnx",
+    "sha256": "a5af4e0e4a4126b449179737209a38140ce2fb15d2810d98f90162c439dc0d75",
+    "size": 76290641
+  },
+  "model/mimi_decoder_int8.onnx": {
+    "url": "https://huggingface.co/islomov/gapi-uz-gapiring-v2/resolve/6d66dbee4024c3a04b0ef7c74f035ff06251d758/edge/mimi_decoder_int8.onnx",
+    "sha256": "7008df92f364372980819258bae820427ffb7ec6cf8c5b5f61e7be69e76a2af6",
+    "size": 22599552
+  },
+  "model/text_conditioner_int8.onnx": {
+    "url": "https://huggingface.co/islomov/gapi-uz-gapiring-v2/resolve/6d66dbee4024c3a04b0ef7c74f035ff06251d758/edge/text_conditioner_int8.onnx",
+    "sha256": "0e2b36275200e0ec547dd45638b08b01faad01aa8f2d0ec52214f51a76d0eda1",
+    "size": 8274203
+  },
+  "model/tokenizer.json": {
+    "url": "https://huggingface.co/islomov/gapi-uz-gapiring-v2/resolve/6d66dbee4024c3a04b0ef7c74f035ff06251d758/edge/tokenizer.json",
+    "sha256": "7f210615ab309434b398f8b0323d68215b244ecca692a81652ea0c67cd1c2b44",
+    "size": 130097
+  },
+  "model/voices/f1.npy": {
+    "url": "https://huggingface.co/islomov/gapi-uz-gapiring-v2/resolve/6d66dbee4024c3a04b0ef7c74f035ff06251d758/edge/voices/f1.npy",
+    "sha256": "1c7bf3300cfb3bb68f44bf3ce48e9e25f242ef12297e37fd7995b81b6218c618",
+    "size": 266368
+  },
+  "model/voices/m1.npy": {
+    "url": "https://huggingface.co/islomov/gapi-uz-gapiring-v2/resolve/6d66dbee4024c3a04b0ef7c74f035ff06251d758/edge/voices/m1.npy",
+    "sha256": "cc537c2437aa55c56f1f60bcacfdaa5b99131d64a201362292aa65d0d73d1833",
+    "size": 266368
+  },
+  "nano/nano.json": {
+    "url": "https://huggingface.co/islomov/gapi-uz-gapiring-nano-v1/resolve/282963328c2974c1348d0cf5c5ce21ba431c3103/nano.json",
+    "sha256": "c4fbc4bc2949618287a84b40fe260591eace38ca420d6f88d36f1cccd15e3269",
+    "size": 655
+  },
+  "nano/nano.onnx": {
+    "url": "https://huggingface.co/islomov/gapi-uz-gapiring-nano-v1/resolve/282963328c2974c1348d0cf5c5ce21ba431c3103/nano.onnx",
+    "sha256": "ad8574d28dded26975a94df4bb9bc5f4969a18370a10467e43678d5ac5aab022",
+    "size": 30671633
+  },
+  "nllb/config.json": {
+    "url": "https://huggingface.co/skywood/nllb-200-distilled-600M-ct2-int8/resolve/e114450981f0bf7792f2d00fe81a4d3c1ce05695/config.json",
+    "sha256": "8f6496adfc930cbfecbe8281112197705c488fab47d34b4829b06d7f478909af",
+    "size": 223
+  },
+  "nllb/model.bin": {
+    "url": "https://huggingface.co/skywood/nllb-200-distilled-600M-ct2-int8/resolve/e114450981f0bf7792f2d00fe81a4d3c1ce05695/model.bin",
+    "sha256": "5c4ef9b2db294afb9de23b4a5e2a79e541631e835f9f42a1f3a7b0259b03198b",
+    "size": 622596144
+  },
+  "nllb/sentencepiece.bpe.model": {
+    "url": "https://huggingface.co/skywood/nllb-200-distilled-600M-ct2-int8/resolve/e114450981f0bf7792f2d00fe81a4d3c1ce05695/sentencepiece.bpe.model",
+    "sha256": "14bb8dfb35c0ffdea7bc01e56cea38b9e3d5efcdcb9c251d6b40538e1aab555a",
+    "size": 4852054
+  },
+  "nllb/shared_vocabulary.json": {
+    "url": "https://huggingface.co/skywood/nllb-200-distilled-600M-ct2-int8/resolve/e114450981f0bf7792f2d00fe81a4d3c1ce05695/shared_vocabulary.json",
+    "sha256": "af53bfd0e6f726209e7325e45b87ab3b14e5856f7d42d7b9be91de3287c45267",
+    "size": 5921176
+  }
+}

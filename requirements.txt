@@ -1,0 +1,14 @@
+flask==3.0.3
+yt-dlp[default]==2026.12.12
+ctranslate2==4.9.4
+sentencepiece==0.2.3
+requests==2.34.2
+edge-tts==7.4.2
+gapiring==0.2.1
+tokenizers==0.22.2
+
+kaldi-native-fbank==1.24.0
+espeakng-loader==0.2.4
+onnxruntime==1.32.0
+numpy==2.4.6
+opencv-python-headless==5.1.0.95

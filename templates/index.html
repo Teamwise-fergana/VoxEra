@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1.0" />
+  <link rel="icon" href="data:,">
+  <title>VoxEra</title>
+  <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+  <div class="app">
+    <header class="topbar">
+      <div class="brand">
+        <div class="logo" aria-hidden="true"><svg viewBox="0 0 42 42" width="40" height="40" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="3.4"><path d="M5 13v5m6-10v17m6-10v16m6-12v16m6-24v15m6-19v11"/></svg></div>
+        <div>
+          <div class="title">Vox<span>Era</span></div>
+        </div>
+      </div>
+
+    </header>
+
+    <main class="shell">
+      <nav class="tabs">
+        <button class="tab active" data-tab="video">🎬 Video dublyaj</button>
+        <button class="tab" data-tab="tts">🎙️ Matn → Nutq</button>
+        <button class="tab" data-tab="translate">🌍 Tarjima</button>
+      </nav>
+
+      <section class="panel active" id="tab-video">
+        <div class="card">
+          <div class="card-title">YouTube videosini dublyaj qilish</div>
+
+          <div class="row">
+            <input aria-label="YouTube havolasi" id="videoUrl" class="input" placeholder="YouTube havolasini joylang…" />
+            <select aria-label="Dublyaj tili" id="videoLang" class="select">
+              <option value="uz">🇺🇿 O'zbek</option>
+              <option value="ru">🇷🇺 Русский</option>
+              <option value="en">🇺🇸 English</option>
+              <option value="tr">🇹🇷 Türkçe</option>
+            </select>
+
+            <button id="videoStart" class="btn primary">🚀 Boshlash</button>
+          </div>
+
+        </div>
+
+        <div class="grid">
+          <div class="card">
+            <div class="card-title">Video</div>
+            <div class="videoWrap">
+              <div id="videoPh" class="videoPh">📺</div>
+              <video id="player" controls playsinline></video>
+            </div>
+            <div class="chunkList"><a id="saveVideo" download="VoxEra.mp4" hidden>MP4 yuklab olish</a></div>
+
+            <div class="stats" id="videoStats">
+              <div class="stat">
+                <div class="statVal" id="stChunks">0</div>
+                <div class="statLbl">Ovozlar</div>
+              </div>
+              <div class="stat">
+                <div class="statVal" id="stProg">0%</div>
+                <div class="statLbl">Jarayon</div>
+              </div>
+              <div class="stat">
+                <div class="statVal" id="stSubs">0/0</div>
+                <div class="statLbl">Gaplar</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-title">Jarayon tafsilotlari</div>
+            <div id="logs" class="logs" role="log"></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="panel" id="tab-tts">
+        <div class="card">
+          <div class="card-title">Matnni o‘qitish</div>
+          <div class="row">
+            <select id="ttsLang" class="select">
+              <option value="uz">🇺🇿 O'zbek</option>
+              <option value="ru">🇷🇺 Русский</option>
+              <option value="en">🇺🇸 English</option>
+              <option value="tr">🇹🇷 Türkçe</option>
+            </select>
+            <select id="ttsVoice" aria-label="O‘qish ovozi" class="select"></select>
+            <button id="ttsBtn" class="btn primary">🎧 O‘qitish</button>
+          </div>
+
+          <textarea maxlength="4500" id="ttsText" class="textarea" rows="7" placeholder="Matn kiriting…"></textarea>
+          <div class="row">
+            <audio id="ttsPlayer" controls></audio>
+            <a id="saveAudio" download="VoxEra.mp3" hidden>MP3 yuklab olish</a>
+            <div role="status" id="ttsMeta" class="meta"></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="panel" id="tab-translate">
+        <div class="card">
+          <div class="card-title">Tarjima</div>
+          <div class="row">
+            <label for="trSource">Asl til</label>
+            <select id="trSource" class="select"><option value="en">English</option><option value="uz">O‘zbek</option><option value="ru">Русский</option><option value="tr">Türkçe</option></select>
+            <label for="trTarget">Tarjima tili</label>
+            <select id="trTarget" class="select">
+              <option value="uz">🇺🇿 O'zbek</option>
+              <option value="ru">🇷🇺 Русский</option>
+              <option value="en">🇺🇸 English</option>
+              <option value="tr">🇹🇷 Türkçe</option>
+            </select>
+            <button id="trBtn" class="btn primary">🔁 Tarjima</button>
+            <button id="trSwap" class="btn">Tozalash</button>
+          </div>
+
+          <div class="grid2">
+            <div>
+              <div class="label">Kiritish</div>
+              <textarea maxlength="4500" id="trInput" class="textarea" rows="10" placeholder="Matn kiriting…"></textarea>
+            </div>
+            <div>
+              <div class="label">Natija</div>
+              <textarea id="trOutput" class="textarea" rows="10" readonly></textarea>
+              <div role="status" id="trMeta" class="meta"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+  </div>
+
+  <script src="/static/hls.light.min.js"></script>
+  <script src="/static/app.js"></script>
+</body>
+</html>
